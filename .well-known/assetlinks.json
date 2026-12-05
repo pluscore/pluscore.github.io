@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.pluscore.zauld",
+    "sha256_cert_fingerprints": ["CF:5A:39:42:61:6B:D4:A8:39:47:7D:00:E2:AE:F0:46:42:5E:33:15:0F:32:16:36:42:E6:7D:A1:45:C0:EB:8D"]
+  }
+}]
