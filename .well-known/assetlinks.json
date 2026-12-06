@@ -3,6 +3,9 @@
   "target": {
     "namespace": "android_app",
     "package_name": "io.github.pluscore.zauld",
-    "sha256_cert_fingerprints": ["CF:5A:39:42:61:6B:D4:A8:39:47:7D:00:E2:AE:F0:46:42:5E:33:15:0F:32:16:36:42:E6:7D:A1:45:C0:EB:8D"]
+    "sha256_cert_fingerprints": [
+      "CF:5A:39:42:61:6B:D4:A8:39:47:7D:00:E2:AE:F0:46:42:5E:33:15:0F:32:16:36:42:E6:7D:A1:45:C0:EB:8D",
+      "21:67:C8:DE:CE:39:0A:C9:CC:09:92:51:80:98:37:7B:4C:E8:0F:0A:38:48:BB:A9:6C:3C:09:D5:F2:25:32:ED"
+    ]
   }
 }]
